@@ -1,6 +1,6 @@
 # [CCM](https://jazz.net/downloads/workflow-management) Components in [ELM](https://jazz.net/)
 
-## Prerequites
+## Prerequisites
 
 
 Server:
